@@ -12,7 +12,7 @@ dependencies = [
   "openai>=1.40.0",
   "sentence-transformers>=3.0.0",
   "neo4j>=5.20.0",
-  "mcp>=1.0.0",
+  "mcp>=1.28.1",
 ]
 
 [project.optional-dependencies]
